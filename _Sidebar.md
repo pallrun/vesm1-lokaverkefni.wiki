@@ -4,4 +4,4 @@
 
 ### **Lokaverkefni**
 
-* [Spurningar]()
+* [Spurningar](https://github.com/pallrun/vesm1-lokaverkefni.wiki.git)
