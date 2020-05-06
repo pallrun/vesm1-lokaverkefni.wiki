@@ -47,7 +47,7 @@
 
     II. Hvað gerir timeout í eftirfarandi falli? pulseIn(pin, value, timeout);
         * Returns the length of the pulse in microseconds or gives up and returns 0 if no complete pulse was received within the timeout.
-[tinkercad linkur fyrir spurningu 6](https://www.tinkercad.com/things/4ybR5Ebskrd)
+[tinkercad linkur fyrir spurningu 6]( https://www.tinkercad.com/things/bYGk2h8yvDA )
 ###     [7] Project 6: Light Theremin (hátalari og ljósviðnám) í TinkerCad Projects (5%)
     I.  Hvað er verkhlutfall (e. duty cycle) og hvernig tengist það tíðni (e. frequency)?
         * The ratio τo/τc is called the duty cycle of the square wave pulses. The effective DC voltage supplied to the load is controlled by adjusting the duty cycle. 2 Using PWM on an Arduino. An Arduino Uno has 14 digital input/output (I/O) pins1.
