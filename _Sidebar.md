@@ -6,4 +6,4 @@
 
 * [svor](https://github.com/pallrun/vesm1-lokaverkefni/wiki/svor)
 
-* [Linkar](https://github.com/pallrun/vesm1-lokaverkefni/wiki/linkar)
+* [videos](https://github.com/pallrun/vesm1-lokaverkefni/wiki/videos)
