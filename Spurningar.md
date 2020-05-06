@@ -15,13 +15,12 @@
 ###     [2] Pushbutton (Digital Input) í TinkerCad Projects (4%)
     I.  Hverju myndi það breyta ef við myndum tengja viðnám fyrir hnappinn í 5V í staðinn fyrir jörð (GND)? 
         LED ljós væri alltaf í gangi. 
-[tinkercad linkur fyrir spurningu 2](https://www.tinkercad.com/things/4ybR5Ebskrd)
 
     II. Afhverju þarf pinni 2 að vera tengdur við jörð?
 
 
     III.Breyttu kóðanum þannig að með að ýta á takkann þá ser slökkt á LED ljósi sem myndi annars lýsa stöðugt.
-
+[tinkercad linkur fyrir spurningu 2](https://www.tinkercad.com/things/4ybR5Ebskrd)
 
 ###     [3] Potentiometer (Analog Input) í TinkerCad Projects (4%)
     I. Arduino er með 10 bita analog to digital converter (ADC). Hvernig virkar ADC og hvaða gildi er verið að vinna með?
@@ -58,4 +57,6 @@
         * Htime = pulseIn(8,HIGH); Ltime = pulseIn(8, LOW); The given function measures the time for which High or Low level is present at PIN8 of Uno. So in a single cycle of wave, we will have the duration for the positive and negative levels in Micro seconds.
         ps. eg held að pwm frequencyið er 490hz
 [tinkercad linkur fyrir spurningu 7](https://www.tinkercad.com/things/4ybR5Ebskrd)
+
+
 _Pall Runar_
