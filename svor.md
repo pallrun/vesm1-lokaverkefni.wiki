@@ -28,7 +28,7 @@
         The ADC reports a ratiometric value. This means that the ADC assumes 5V is 1023 and anything less than 5V will be a ratio between 5V and 1023.
 
     II. Hvað gerist ef við tengjum digital skynjara við analog pinna?
-        virkar ekki eins vel,
+        virkar ekki eins vel, eða virkar ekki
 [tinkercad linkur fyrir spurningu 3]( https://www.tinkercad.com/things/7byRXqYA8WV )
 ###     [4] Using the Serial Monitor í TinkerCad Projects (4%)
     I.  Hvað þýðir 9600 baud í Serial.begin(9600) og hvað gerist ef þú breytir gildinu?
