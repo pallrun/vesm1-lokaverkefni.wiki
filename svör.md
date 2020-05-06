@@ -34,7 +34,6 @@
     I.  Hvað þýðir 9600 baud í Serial.begin(9600) og hvað gerist ef þú breytir gildinu?
         * "9600 baud" means that the serial port is capable of transferring a maximum of 9600 bits per second
         ef þu breytir 9600 í t.d. 300 þá sendir arduinoið data miklu hægar og ef þu breytir því í 57600 eða eitthvað þá sendir arduinoið data hraðar
-[tinkercad linkur fyrir spurningu 4](https://www.tinkercad.com/things/4ybR5Ebskrd)
 
 ###     [5] Photoresistor (Analog Input) í TinkerCad Projects (4%)
     I.  Útskýrðu færibreyturnar og gildin í map fallinu. Afhverju þarf úttakið í analogWrite að vera á bilinu 0-255?
