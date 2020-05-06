@@ -4,6 +4,6 @@
 
 ### **Lokaverkefni**
 
-* [Spurningar](https://github.com/pallrun/vesm1-lokaverkefni/wiki/Spurningar)
+* [svor](https://github.com/pallrun/vesm1-lokaverkefni/wiki/svor)
 
 * [Linkar](https://github.com/pallrun/vesm1-lokaverkefni/wiki/linkar)
