@@ -17,7 +17,7 @@
         LED ljós væri alltaf í gangi. 
 
     II. Afhverju þarf pinni 2 að vera tengdur við jörð?
-
+        
 
     III.Breyttu kóðanum þannig að með að ýta á takkann þá ser slökkt á LED ljósi sem myndi annars lýsa stöðugt.
 [tinkercad linkur fyrir spurningu 2](https://www.tinkercad.com/things/4ybR5Ebskrd)
