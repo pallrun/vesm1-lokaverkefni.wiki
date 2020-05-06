@@ -14,7 +14,8 @@
 
 ###     [2] Pushbutton (Digital Input) í TinkerCad Projects (4%)
     I.  Hverju myndi það breyta ef við myndum tengja viðnám fyrir hnappinn í 5V í staðinn fyrir jörð (GND)? 
-        LED ljós væri alltaf í gangi. [tinkercad linkur](https://www.tinkercad.com/things/4ybR5Ebskrd)
+        LED ljós væri alltaf í gangi. 
+[tinkercad linkur](https://www.tinkercad.com/things/4ybR5Ebskrd)
 
     II. Afhverju þarf pinni 2 að vera tengdur við jörð?
 
