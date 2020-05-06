@@ -30,3 +30,5 @@ _það kom ekki svona með í kitinu mínu svo ég gat ekki prófað verklegt_
 [[verklegt video]](https://github.com/pallrun/vesm1-lokaverkefni/blob/master/66.mp4)
 
 <video src="66.mp4" width="320" height="200" controls preload></video>
+
+<video src="https://github.com/pallrun/vesm1-lokaverkefni/blob/master/66.mp4" width="320" height="200" controls preload></video>
