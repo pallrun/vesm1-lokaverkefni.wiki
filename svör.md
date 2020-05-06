@@ -41,7 +41,7 @@
     (analogWrite(9, map(sensorValue, 0, 1023, 0, 255));)
         * analogue -> digital converter 0-1013 er 10 bit
         og 0-255 pwm timer analogwrite er 8 bit
-[tinkercad linkur fyrir spurningu 5](https://www.tinkercad.com/things/4ybR5Ebskrd)
+[tinkercad linkur fyrir spurningu 5]( https://www.tinkercad.com/things/56BRsvZuLAc )
 ###     [6] Ultrasonic Distance Sensor í TinkerCad Projects (5%)
     I.  Breyttu kóðanum þannig að hann vinnur eingöngu með sentimetra.
 
